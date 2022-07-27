@@ -2,9 +2,13 @@ Spotify mobile App Auth Clone#
 
 
 ## Run locally on your development machine
-`npm start `
 
-
+```
+git clone xxxxxxx
+npm install
+or
+yarn install
+```
 
 
 
